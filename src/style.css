@@ -1,0 +1,72 @@
+:root {
+  --playfair-display: "Playfair Display", serif;
+  --plus-jakarta-sans: "Plus Jakarta Sans", sans-serif;
+
+  --primary-color: #36398E;
+  --secondary-color: #121212;
+
+  --Gren: #009F3C;
+  --black-300: #2F2F2F;
+  --black-400: #1f1e31;
+  --black-500: #555555;
+  --gray-100: #888888;
+
+  --color-white: #fff;
+  --color-creamson: #fff0de;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.hero { 
+    padding: 10px 30px 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+}
+
+.hero img { 
+    width: 50% ;
+}
+
+.hero_navbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  list-style-type: none;
+}
+
+.hero_navbar a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.Section1 { 
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 50px ;
+}
+
+.section1_text { 
+
+} 
+
+.section1_grid img {
+  width: 90vh;
+  height: auto;
+  object-fit: cover;
+}
+
+/* .Section1_background { 
+  width: 100vh;
+  height: auto;
+  display: flex;
+  position: relative;
+  z-index: -1;
+} */
